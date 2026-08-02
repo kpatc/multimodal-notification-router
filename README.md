@@ -46,29 +46,23 @@ not as a single zero-context classifier.
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A[Incoming message] --> B{Media type}
-    B -->|Text| C[Text analyzer]
-    B -->|Image| D[OCR and vision analyzer]
-    B -->|Voice| E[Audio transcription and analyzer]
+![Multimodal Notification Router architecture](docs/architecture.svg)
 
-    C --> F[Content signals]
-    D --> F
-    E --> F
+<details>
+<summary>Text alternative</summary>
 
-    G[User, group and business data] --> H[Personalized context]
-    I[Message and event history] --> J[BM25 and embedding retrieval]
-
-    F --> K[Specialist experts]
-    H --> K
-    J --> K
-
-    K --> L[Deterministic decision baseline]
-    L --> M[OpenRouter structured adjudication]
-    M --> N[High-precision safety guardrails]
-    N --> O[Action, type, reason, confidence, evidence]
+```text
+Incoming message
+  -> text / image / voice analysis
+  -> normalized content signals
+  -> personalized context + hybrid historical retrieval
+  -> urgency / importance / trust / preference / risk / fatigue experts
+  -> structured LLM adjudication
+  -> deterministic safety guardrails
+  -> action + message type + reason + confidence + evidence IDs
 ```
+
+</details>
 
 The LLM can resolve ambiguous cases, but it cannot override high-confidence
 safety rules. If an external model is unavailable, the router falls back to a
