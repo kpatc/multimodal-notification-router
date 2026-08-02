@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,urgent,The message contains an urgent request with enough context to notify now. Similar historical messages were found.,0.72,message_0243
+msg_091,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now.",0.90,none
+msg_090,digest,unknown,User is in DND and the message lacks urgency or direct dependency.,0.61,message_0106
+msg_048,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.88,message_0151
+msg_040,mute,greeting,"The message has low relevance or too much risk for this user, so it should be muted. Similar historical messages were found.",0.63,message_0265
+msg_075,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.71,message_0407
+msg_005,digest,promotion,Useful but non-urgent promotional content can be shown later in a digest. Similar historical messages were found.,0.74,message_0065
+msg_104,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.65,message_0065
+msg_069,mute,greeting,Group is muted and message is a repetitive greeting with low urgency.,0.43,message_0014
+msg_107,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now.",0.91,none
+msg_070,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.90,message_0369
+msg_003,notify,business_update,Trusted business update is tied to recent activity and needs immediate attention. Similar historical messages were found.,0.91,message_0031
+msg_099,digest,personal,Message is non-urgent and can wait until the standup.,0.66,message_0227
+msg_008,notify,urgent,The message contains an urgent request with enough context to notify now. Similar historical messages were found.,0.69,message_0296
+msg_092,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.69,message_0102
+msg_060,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.87,message_0284
+msg_004,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.92,message_0005
+msg_030,mute,promotion,User is in DND and the message is a low-value promotion for clothing.,0.42,message_0115
+msg_045,notify,event,"Urgent delivery confirmation needed for access, similar to past delivery context.",0.68,message_0378
+msg_052,mute,business_update,Low trust in the business and user is in DND mode.,0.70,message_0207
+msg_009,digest,personal,Low urgency and group muted; can wait for later engagement.,0.49,message_0074
+msg_071,digest,personal,"The message is about a tentative plan with no urgency, suitable for later review.",0.58,message_0363
+msg_016,mute,promotion,Promotional message is not useful for this user and should be muted. Similar historical messages were found.,0.63,message_0024
+msg_065,digest,promotion,User is in DND mode and prefers not to receive promotional notifications now.,0.80,message_0261
+msg_038,mute,forward,Message is a chain forward with no urgency or safety concern.,0.41,message_0131
+msg_086,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.88,message_0222
+msg_014,mute,promotion,User is in DND and has a high dismiss rate for promotions.,0.37,message_0017
+msg_094,mute,promotion,"User has high fatigue and low engagement with promotions, making this offer unwanted.",0.31,message_0356
+msg_029,mute,forward,Message is a low-value forward about selling clothing with no urgency or trust.,0.54,message_0113
+msg_105,digest,personal,The message is useful but not urgent enough to interrupt now.,0.70,none
+msg_002,digest,urgent,User is currently in DND and has low engagement; this can wait for later review.,0.66,message_0003
+msg_010,digest,business_update,User is in DND and feedback request can wait; it's a low urgency update.,0.78,message_0011
+msg_078,mute,forward,"Forwarded chain-like content with low urgency and weak usefulness, so it should be muted. Similar historical messages were found.",0.61,message_0151
+msg_013,digest,event,The message is useful but not urgent enough to interrupt now. Similar historical messages were found.,0.74,message_0114
+msg_018,mute,forward,"Forwarded chain-like content with low urgency and weak usefulness, so it should be muted. Similar historical messages were found.",0.64,message_0026
+msg_044,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.92,message_0321
+msg_032,digest,personal,User requested slides with no urgency; can wait for response.,0.60,message_0119
+msg_106,digest,personal,Message about dance practice change can wait; user is currently in DND mode.,0.65,message_0234
+msg_006,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.90,message_0067
+msg_109,digest,event,User is in DND; urgency does not justify immediate notification.,0.66,message_0151
+msg_108,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.91,message_0094
+msg_019,mute,personal,Message is a potential scam; low trust and user is in DND mode.,0.70,message_0277
+msg_088,mute,promotion,User is in DND and the message is a low-priority follow-up without urgency.,0.42,message_0224
+msg_056,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.65,message_0226
+msg_027,digest,promotion,Promotional content for travel packages; user is in DND and prefers not to be notified.,0.65,message_0007
+msg_050,digest,event,User is in DND and the message can wait; it's a routine health update.,0.71,message_0278
+msg_083,digest,personal,User stated 'Nothing urgent' and prefers to review later.,0.66,message_0219
+msg_063,digest,personal,User is in DND and message lacks urgency despite payment request context.,0.60,message_0151
+msg_033,digest,greeting,User is in DND and message is non-urgent and personal.,0.67,message_0009
+msg_061,mute,greeting,Message is a chain greeting; user is in DND and group is muted.,0.51,message_0080
+msg_020,mute,promotion,Promotional message is not useful for this user and should be muted. Similar historical messages were found.,0.64,message_0221
+msg_017,mute,promotion,User is in DND and this is a promotional message about a pending charge.,0.42,message_0025
+msg_058,mute,forward,User is in DND and group is muted; this is a low-value forward with no urgency.,0.58,message_0016
+msg_026,mute,business_update,Message is a scam attempt for verification; user is in DND and has muted this business.,0.70,message_0032
+msg_047,digest,event,Lift maintenance is scheduled; can wait for update without urgency.,0.66,message_0328
+msg_046,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.94,message_0221
+msg_042,notify,urgent,Urgent security alert about main gate closure requires immediate action to avoid towing.,0.63,message_0070
+msg_079,digest,promotion,Useful but non-urgent promotional content can be shown later in a digest. Similar historical messages were found.,0.74,message_0369
+msg_098,notify,personal,Urgent decision needed regarding the appointment; user should be informed despite DND.,0.63,message_0367
+msg_037,digest,personal,Message indicates urgency but user is in DND and has low engagement.,0.56,message_0271
+msg_007,digest,event,Event registration is open; user prefers to digest non-urgent updates.,0.62,message_0008
+msg_085,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.92,message_0221
+msg_001,notify,urgent,Urgent water supply issue due to valve status; immediate action needed for drinking water.,0.60,message_0240
+msg_021,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.90,message_0029
+msg_028,mute,promotion,User is in DND and this is a promotional message with no urgent need.,0.55,message_0034
+msg_012,mute,forward,Message is a repetitive forward with low urgency and value.,0.40,message_0040
+msg_064,mute,promotion,User is in DND and this is a promotional message with no urgent context.,0.53,message_0159
+msg_103,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.67,message_0065
+msg_031,notify,urgent,Upcoming incident review meeting requires immediate attention due to potential action item delays.,0.69,message_0057
+msg_057,digest,urgent,User is in DND and has high fatigue; message can wait despite urgency.,0.66,message_0266
+msg_087,mute,promotion,"Unsolicited marketing outreach lacks personalization and specific details, raising scam concerns.",0.42,message_0220
+msg_067,digest,personal,Payment reminder can wait; user is in DND and has low urgency.,0.72,message_0068
+msg_039,notify,event,Urgent request for fee receipt due to school deadline for field-trip list.,0.71,message_0364
+msg_082,notify,urgent,Immediate payment failures for live users require urgent attention.,0.61,message_0218
+msg_066,mute,promotion,User is in DND mode and this is a promotional message with low engagement history.,0.70,message_0257
+msg_049,notify,unknown,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.70,message_0154
+msg_015,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.93,message_0045
+msg_051,mute,promotion,User is in DND and has a high dismiss rate for promotions.,0.71,message_0257
+msg_097,digest,personal,User indicated no urgency and prefers to talk tomorrow morning.,0.67,message_0366
+msg_089,digest,unknown,Message about a lost item can wait; user is in DND and has low engagement.,0.60,message_0382
+msg_053,mute,forward,Message is a non-urgent market note with no immediate relevance to user.,0.60,message_0411
+msg_059,digest,promotion,Useful but non-urgent promotional content can be shown later in a digest. Similar historical messages were found.,0.74,message_0208
+msg_024,mute,promotion,User is in DND and has a high dismiss rate for promotions.,0.71,message_0257
+msg_072,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.94,message_0369
+msg_036,mute,unknown,"Message requests verification via a link, which is untrusted and could be a scam.",0.69,message_0283
+msg_076,mute,business_update,Low trust in the business and user is in DND mode.,0.70,message_0207
+msg_055,notify,personal,User needs immediate assistance based on urgency of the situation outside.,0.64,message_0367
+msg_102,notify,personal,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.66,message_0371
+msg_080,digest,personal,"The message is about moving a car for a repair truck, which can wait and is not urgent.",0.62,message_0378
+msg_093,notify,business_update,Trusted business update is tied to recent activity and needs immediate attention. Similar historical messages were found.,0.86,message_0262
+msg_034,mute,greeting,User is in DND and group is muted; message lacks urgency or importance.,0.58,message_0009
+msg_035,notify,unknown,The sender and context are important enough to notify the user now. Similar historical messages were found.,0.70,message_0281
+msg_101,digest,personal,Message is low urgency and can wait; user is currently in DND mode.,0.65,message_0370
+msg_041,digest,business_update,The survey is not urgent and can wait; user is currently in DND mode.,0.53,message_0308
+msg_011,mute,greeting,"The message has low relevance or too much risk for this user, so it should be muted. Similar historical messages were found.",0.66,message_0132
+msg_110,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now.",0.91,none
+msg_095,mute,scam,"Suspicious request pattern with high scam risk, so it should be muted now. Similar historical messages were found.",0.92,message_0087
+msg_074,mute,forward,"Forwarded chain-like content with low urgency and weak usefulness, so it should be muted. Similar historical messages were found.",0.62,message_0301
+msg_073,mute,forward,"Forwarded chain-like content with low urgency and weak usefulness, so it should be muted. Similar historical messages were found.",0.65,message_0147
+msg_054,digest,personal,The message is useful but not urgent enough to interrupt now. Similar historical messages were found.,0.71,message_0221
+msg_068,digest,personal,No urgency in planning discussion; can wait for later review.,0.60,message_0369
+msg_100,notify,urgent,Urgent payment issue requires immediate attention due to client escalation in 20 minutes.,0.72,message_0362
+msg_062,mute,forward,"Forwarded chain-like content with low urgency and weak usefulness, so it should be muted. Similar historical messages were found.",0.67,message_0289
+msg_096,digest,unknown,Message is not urgent and user is in DND mode; can wait for later review.,0.59,message_0387
+msg_043,mute,forward,"Message is a forward and user is in DND mode, indicating low engagement tolerance.",0.68,message_0002
+msg_077,notify,event,"The bus list closes this evening, requiring immediate attention for consent.",0.77,message_0364
+msg_081,notify,urgent,Pickup location change is time-sensitive; user needs to arrive by 3:40.,0.61,message_0217
+msg_025,notify,business_update,Trusted business update is tied to recent activity and needs immediate attention. Similar historical messages were found.,0.91,message_0297
+msg_084,mute,spam,"Message is an unsolicited offer with high rewards and urgent action request, typical of scams.",0.81,message_0314
+msg_022,notify,event,Operational group update is time-sensitive and should be surfaced now. Similar historical messages were found.,0.88,message_0221
